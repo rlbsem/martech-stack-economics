@@ -24,9 +24,9 @@ The calculated operating-year difference from the reference is **USD $94,333.28*
 
 [Inspect exact decisions, monthly lines and independent optimum checks](docs/evidence/enterprise/acceptance/decision.json) · [Assumptions and mathematical contract](docs/enterprise-economics.md) · [Execution evidence and limitations](docs/evidence/enterprise/README.md)
 
-![Actual enterprise console showing calculated annual alternatives, monthly costs and selected routes](docs/evidence/enterprise/browser/optimized-operating-desktop.png)
+![Modernized Enterprise Integration Economics Console — Institutional FinOps Capacity Terminal](docs/evidence/console-redesign/after-optimized-operating-1440.png)
 
-[Actual mobile console](docs/evidence/enterprise/browser/optimized-operating-mobile.png) · [Screenshot provenance](docs/evidence/enterprise/browser/browser-verification.json)
+*Fresh presentation capture of the modernized enterprise console ([before/after gallery & provenance](docs/evidence/console-redesign/README.md)). Historical acceptance captures preserved byte-for-byte: [original desktop console](docs/evidence/enterprise/browser/optimized-operating-desktop.png) · [original mobile console](docs/evidence/enterprise/browser/optimized-operating-mobile.png) · [historical browser verification](docs/evidence/enterprise/browser/browser-verification.json).*
 
 ## Why the decision is useful
 

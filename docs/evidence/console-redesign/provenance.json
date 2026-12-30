@@ -1,0 +1,94 @@
+{
+  "format": "console-redesign-presentation/v1",
+  "classification": "Presentation preview assets \u2014 distinct from preserved historical acceptance evidence",
+  "captured_at": "2026-12-29T05:45:45.783903+00:00",
+  "browser": "Chromium 140.0.7339.16",
+  "baseline_commit": "251087ba4e7b7947b1f95320f1a9c677ebd61d7c",
+  "baseline_web_sha256": {
+    "src/stack_economics/enterprise/web/index.html": "b141a69381857cd8104d8c29462ffb968d311b4403c8c42b1d12223c627e0b58",
+    "src/stack_economics/enterprise/web/style.css": "96bd5c21e08553d332b1348f96a954fc67d9442d71318d6a43e67ef181cd3541",
+    "src/stack_economics/enterprise/web/app.js": "6e41ee8ed17cb9683c3d9bb9da81e4d5de1d5db3434b4804f8c3972ee75661f1"
+  },
+  "current_web_sha256": {
+    "src/stack_economics/enterprise/web/index.html": "385e04c92212e0d4e37bfc5faa8c0b0fdb298725f99c908247d8b2cef631b685",
+    "src/stack_economics/enterprise/web/style.css": "818cfc2d757f852295dfc4945ae2ba95400e322cacd81600f65e33db42240646",
+    "src/stack_economics/enterprise/web/app.js": "e0f69e79a16691105bf2efc93f8e0f01e3c4935dfe9912961403d073f86d7cb9"
+  },
+  "synthetic": true,
+  "historical_acceptance_preserved_byte_for_byte": [
+    "docs/evidence/enterprise/browser",
+    "docs/evidence/enterprise/acceptance",
+    "docs/evidence/enterprise/preserved-files.json",
+    "docs/evidence/execution"
+  ],
+  "captures": {
+    "before-optimized-operating-1440.png": {
+      "variant": "before",
+      "architecture": "optimized",
+      "condition": "operating",
+      "month": "2026-11",
+      "width": 1440,
+      "height": 1200,
+      "sha256": "eb7ac4033789dfb518dc2beea1faa01573ce5fbc41e965d9361b30f8e6c05401",
+      "bytes": 105416
+    },
+    "before-resilient-disruption-1440.png": {
+      "variant": "before",
+      "architecture": "resilient",
+      "condition": "campaign-disruption",
+      "month": "2026-11",
+      "width": 1440,
+      "height": 1200,
+      "sha256": "2ee0edfab8b9c3546c0e38768439dbd23e0020acb825ad2daba046dc6dcb90e9",
+      "bytes": 105702
+    },
+    "after-optimized-operating-1440.png": {
+      "variant": "after",
+      "architecture": "optimized",
+      "condition": "operating",
+      "month": "2026-11",
+      "width": 1440,
+      "height": 1200,
+      "sha256": "c6af819325506f69cce39b054024bef42450d2433dee0128838234561089e5e2",
+      "bytes": 157076
+    },
+    "after-optimized-operating-full-1440.png": {
+      "variant": "after",
+      "architecture": "optimized",
+      "condition": "operating",
+      "month": "2026-11",
+      "width": 1440,
+      "full_page": true,
+      "sha256": "7071138d9e7fe552ecdb475fcd3183b3254768c2f0b47479560caf512b1b4bdb",
+      "bytes": 341536
+    },
+    "after-resilient-disruption-1440.png": {
+      "variant": "after",
+      "architecture": "resilient",
+      "condition": "campaign-disruption",
+      "month": "2026-11",
+      "width": 1440,
+      "height": 1200,
+      "sha256": "2852b6c5bb209edce3bc44674e640e90061928d883b21d353b6fd2fc75491454",
+      "bytes": 155853
+    },
+    "after-mobile-optimized-390.png": {
+      "variant": "after",
+      "architecture": "optimized",
+      "condition": "operating",
+      "width": 390,
+      "height": 844,
+      "sha256": "70fe8d336cf7fc5d09762cbf7255f0cb361896a96108fdba3d425bab5db2e917",
+      "bytes": 50227
+    },
+    "after-mobile-optimized-320.png": {
+      "variant": "after",
+      "architecture": "optimized",
+      "condition": "operating",
+      "width": 320,
+      "height": 844,
+      "sha256": "e1e53a9b8a5ed7ff1ae4d6187d3fb613f01711ca9612961cb57313956c445e8a",
+      "bytes": 49869
+    }
+  }
+}
