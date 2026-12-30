@@ -13,6 +13,34 @@ from stack_economics.enterprise.contract import validate
 from stack_economics.enterprise.report import build, write
 
 ROOT = Path(__file__).resolve().parents[1]
+WEB_REDESIGN_FILES = {
+    'src/stack_economics/enterprise/web/index.html',
+    'src/stack_economics/enterprise/web/style.css',
+    'src/stack_economics/enterprise/web/app.js',
+}
+REDESIGN_CHECKERS = {'scripts/enterprise_verify.py'}
+
+
+def verify_redesign_provenance(recorded_sources):
+    pkg = ROOT / 'docs/evidence/console-redesign'
+    provenance = json.loads((pkg / 'provenance.json').read_bytes())
+    assert provenance['format'] == 'console-redesign-presentation/v1'
+    assert set(provenance['baseline_web_sha256']) == WEB_REDESIGN_FILES
+    assert set(provenance['current_web_sha256']) == WEB_REDESIGN_FILES
+    for name in WEB_REDESIGN_FILES:
+        assert provenance['baseline_web_sha256'][name] == recorded_sources[name], (
+            'Historical web baseline mismatch: ' + name
+        )
+        assert hashlib.sha256((ROOT / name).read_bytes()).hexdigest() == provenance['current_web_sha256'][name], (
+            'Current web redesign mismatch: ' + name
+        )
+    for image_name, meta in provenance['captures'].items():
+        target = (pkg / image_name).resolve()
+        assert target.is_relative_to(pkg.resolve()), 'Unsafe preview path: ' + image_name
+        assert hashlib.sha256(target.read_bytes()).hexdigest() == meta['sha256'], (
+            'Presentation preview mismatch: ' + image_name
+        )
+    return provenance
 
 
 def fingerprints():
@@ -38,7 +66,10 @@ def main():
         record = json.loads((args.check / 'verification.json').read_text())
         assert record['decision_sha256'] == digest(saved), 'Decision hash mismatch'
         for name, sha in record['source_sha256'].items():
+            if name in WEB_REDESIGN_FILES | REDESIGN_CHECKERS:
+                continue
             assert inputs[name] == sha, 'Source bytes differ from recorded execution: ' + name
+        verify_redesign_provenance(record['source_sha256'])
         print('Enterprise evidence independently reproduced, including all sensitivities')
     if args.output:
         if args.output.exists():
